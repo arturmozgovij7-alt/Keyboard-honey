@@ -1,0 +1,196 @@
+{
+    "logs": [
+        {
+            "outputFile": "ua.artur.keyboard.app-debug-3:/values-night-v8_values-night-v8.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,145,200,247,292,345,387,439,493,545,591",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "95,140,195,242,287,340,382,434,488,540,586,633"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "568"
+                    },
+                    "to": {
+                        "startLines": "14",
+                        "startColumns": "4",
+                        "startOffsets": "638",
+                        "endLines": "22",
+                        "endColumns": "12",
+                        "endOffsets": "1190"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\Artur\\.gradle\\daemon\\9.6.0\\ua.artur.keyboard.app-debug-3:\\values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "1,2,4,3",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "16,64,174,117",
+                        "endColumns": "47,52,56,56",
+                        "endOffsets": "59,112,226,169"
+                    },
+                    "to": {
+                        "startLines": "14,15,16,17",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "638,686,739,796",
+                        "endColumns": "47,52,56,56",
+                        "endOffsets": "681,734,791,848"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "1,7,9,5,10,11,6,8,4,2,3,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "16,302,399,213,454,499,260,347,159,61,113,552",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "56,342,449,255,494,547,297,394,208,108,154,594"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,145,200,247,292,345,387,439,493,545,591",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "95,140,195,242,287,340,382,434,488,540,586,633"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "506"
+                    },
+                    "to": {
+                        "startLines": "18",
+                        "startColumns": "4",
+                        "startOffsets": "853",
+                        "endLines": "25",
+                        "endColumns": "12",
+                        "endOffsets": "1343"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "C:\\Users\\Artur\\.gradle\\daemon\\9.6.0\\ua.artur.keyboard.app-debug-3:\\values-night-v8_values-night-v8.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values-night\\colors.xml",
+                    "from": {
+                        "startLines": "1,7,9,5,10,11,6,8,4,2,3,12",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "16,302,399,213,454,499,260,347,159,61,113,552",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "56,342,449,255,494,547,297,394,208,108,154,594"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,145,200,247,292,345,387,439,493,545,591",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "95,140,195,242,287,340,382,434,488,540,586,633"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values-night\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "8",
+                        "endColumns": "12",
+                        "endOffsets": "501"
+                    },
+                    "to": {
+                        "startLines": "14",
+                        "startColumns": "4",
+                        "startOffsets": "638",
+                        "endLines": "21",
+                        "endColumns": "12",
+                        "endOffsets": "1123"
+                    }
+                }
+            ]
+        },
+        {
+            "outputFile": "ua.artur.keyboard.app-debug-3:/values_values.arsc.flat",
+            "map": [
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\strings.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "14,15,16,17",
+                        "startColumns": "4,4,4,4",
+                        "startOffsets": "638,686,739,796",
+                        "endColumns": "47,52,56,56",
+                        "endOffsets": "681,734,791,848"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\colors.xml",
+                    "from": {
+                        "startLines": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startColumns": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1",
+                        "startOffsets": "-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1,-1"
+                    },
+                    "to": {
+                        "startLines": "2,3,4,5,6,7,8,9,10,11,12,13",
+                        "startColumns": "4,4,4,4,4,4,4,4,4,4,4,4",
+                        "startOffsets": "55,100,145,200,247,292,345,387,439,493,545,591",
+                        "endColumns": "44,44,54,46,44,52,41,51,53,51,45,46",
+                        "endOffsets": "95,140,195,242,287,340,382,434,488,540,586,633"
+                    }
+                },
+                {
+                    "source": "C:\\Users\\Artur\\Downloads\\project\\8\\keyboard\\app\\src\\main\\res\\values\\styles.xml",
+                    "from": {
+                        "startLines": "1",
+                        "startColumns": "4",
+                        "startOffsets": "16",
+                        "endLines": "9",
+                        "endColumns": "12",
+                        "endOffsets": "572"
+                    },
+                    "to": {
+                        "startLines": "18",
+                        "startColumns": "4",
+                        "startOffsets": "853",
+                        "endLines": "26",
+                        "endColumns": "12",
+                        "endOffsets": "1409"
+                    }
+                }
+            ]
+        }
+    ]
+}

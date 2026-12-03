@@ -1,0 +1,27 @@
+import org.gradle.api.tasks.compile.JavaCompile
+
+plugins {
+    id("com.android.application")
+}
+
+android {
+    namespace = "ua.artur.keyboard"
+    compileSdk = 36
+
+    defaultConfig {
+        applicationId = "ua.artur.keyboard"
+        minSdk = 23
+        targetSdk = 36
+        versionCode = 1
+        versionName = "1.0"
+    }
+
+    compileOptions {
+        sourceCompatibility = JavaVersion.VERSION_17
+        targetCompatibility = JavaVersion.VERSION_17
+    }
+}
+
+tasks.withType<JavaCompile>().configureEach {
+    options.encoding = "UTF-8"
+}

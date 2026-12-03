@@ -1,0 +1,8 @@
+ua.artur.keyboard.app-pngs-0 C:\Users\Artur\Downloads\project\8\keyboard\app\build\generated\res\pngs\debug
+ua.artur.keyboard.app-updated_navigation_xml-1 C:\Users\Artur\Downloads\project\8\keyboard\app\build\generated\updated_navigation_xml\debug
+ua.artur.keyboard.app-packageDebugResources-2 C:\Users\Artur\Downloads\project\8\keyboard\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+ua.artur.keyboard.app-packageDebugResources-3 C:\Users\Artur\Downloads\project\8\keyboard\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+ua.artur.keyboard.app-debug-4 C:\Users\Artur\Downloads\project\8\keyboard\app\build\intermediates\merged_res\debug\mergeDebugResources
+ua.artur.keyboard.app-debug-5 C:\Users\Artur\Downloads\project\8\keyboard\app\src\debug\res
+ua.artur.keyboard.app-main-6 C:\Users\Artur\Downloads\project\8\keyboard\app\src\main\res
+gradleHome-0 C:\Users\Artur\.gradle
